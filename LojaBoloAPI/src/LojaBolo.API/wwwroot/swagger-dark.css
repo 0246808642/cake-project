@@ -1,0 +1,135 @@
+body {
+    background-color: #1e1e1e; /* Dark gray background */
+    color: #c9c9c9;           /* Light gray text */
+}
+
+/* Base text elements */
+.swagger-ui .info .title,
+.swagger-ui .info p,
+.swagger-ui .info li,
+.swagger-ui .info h1,
+.swagger-ui .info h2,
+.swagger-ui .info h3,
+.swagger-ui .info h4,
+.swagger-ui .info h5,
+.swagger-ui .info h6,
+.swagger-ui .info a {
+    color: #e0e0e0;
+}
+
+.swagger-ui .scheme-container {
+    background-color: #2d2d2d;
+    box-shadow: 0 1px 2px 0 rgba(0,0,0,.15);
+}
+
+.swagger-ui .opblock {
+    background: #252525;
+    border-color: #383838;
+}
+
+.swagger-ui .opblock .opblock-summary-operation-id,
+.swagger-ui .opblock .opblock-summary-path,
+.swagger-ui .opblock .opblock-summary-path__deprecated,
+.swagger-ui .opblock .opblock-summary-description {
+    color: #e0e0e0;
+}
+
+.swagger-ui .opblock .opblock-section-header {
+    background: #333;
+    border-color: #444;
+}
+
+.swagger-ui .opblock .opblock-section-header h4 {
+    color: #e0e0e0;
+}
+
+.swagger-ui .opblock-description {
+    color: #c9c9c9;
+}
+
+.swagger-ui .btn {
+    border-color: gray;
+    color: #e0e0e0;
+    background: #444;
+}
+
+.swagger-ui .btn:hover {
+    background: #555;
+    color: #fff;
+}
+
+/* Models Section */
+.swagger-ui section.models {
+    background: #252525;
+    border-color: #383838;
+}
+
+.swagger-ui section.models h4 {
+    color: #e0e0e0;
+}
+
+.swagger-ui section.models .model-container {
+    background: #2d2d2d;
+}
+
+/* Input boxes / Text areas */
+.swagger-ui input[type=email],
+.swagger-ui input[type=file],
+.swagger-ui input[type=password],
+.swagger-ui input[type=search],
+.swagger-ui input[type=text],
+.swagger-ui textarea {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+/* Dropdowns */
+.swagger-ui select {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+/* Parameter tables */
+.swagger-ui table thead tr th,
+.swagger-ui table tbody tr td {
+    color: #e0e0e0;
+}
+
+/* Dialog boxes (like Authorize) */
+.swagger-ui .dialog-ux .modal-ux {
+    background: #2d2d2d;
+    border: 1px solid #444;
+}
+
+.swagger-ui .dialog-ux .modal-ux-header h3 {
+    color: #e0e0e0;
+}
+
+.swagger-ui .dialog-ux .modal-ux-content h4 {
+    color: #e0e0e0;
+}
+
+.swagger-ui .dialog-ux .modal-ux-content p {
+    color: #c9c9c9;
+}
+
+/* "Responses" table headers */
+.swagger-ui .response-col_status,
+.swagger-ui .response-col_links,
+.swagger-ui .response-col_description {
+    color: #c9c9c9;
+}
+
+/* Syntax highlighted JSON */
+.swagger-ui .highlight-code {
+    background-color: #1e1e1e !important;
+}
+
+.swagger-ui .model,
+.swagger-ui .model-title,
+.swagger-ui .prop-type,
+.swagger-ui .prop-format {
+    color: #c9c9c9;
+}

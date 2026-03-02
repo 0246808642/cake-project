@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LojaBolo.API</name>
+    </assembly>
+    <members>
+        <member name="M:LojaBolo.API.Controllers.AuthController.Register(LojaBolo.Application.DTOs.RegisterRequest,System.Threading.CancellationToken)">
+            <summary>Register a new customer account</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.AuthController.Login(LojaBolo.Application.DTOs.LoginRequest,System.Threading.CancellationToken)">
+            <summary>Login and receive JWT tokens</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.AuthController.Refresh(LojaBolo.Application.DTOs.RefreshTokenRequest,System.Threading.CancellationToken)">
+            <summary>Refresh an expired JWT token</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.AuthController.Revoke(System.Threading.CancellationToken)">
+            <summary>Logout — revoke refresh token</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CategoriesController.GetAll(System.Threading.CancellationToken)">
+            <summary>List all active categories</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CategoriesController.GetById(System.Guid,System.Threading.CancellationToken)">
+            <summary>Get a category by ID</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CategoriesController.Create(LojaBolo.Application.DTOs.CategoryRequest,System.Threading.CancellationToken)">
+            <summary>Create a new category (Admin only)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CategoriesController.Update(System.Guid,LojaBolo.Application.DTOs.CategoryRequest,System.Threading.CancellationToken)">
+            <summary>Update a category (Admin only)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CategoriesController.Delete(System.Guid,System.Threading.CancellationToken)">
+            <summary>Deactivate a category (Admin only)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CustomersController.GetMe(System.Threading.CancellationToken)">
+            <summary>Get my profile</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CustomersController.UpdateProfile(LojaBolo.Application.DTOs.UpdateCustomerRequest,System.Threading.CancellationToken)">
+            <summary>Update my profile</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.CustomersController.UpdateAddress(LojaBolo.Application.DTOs.UpdateCustomerAddressRequest,System.Threading.CancellationToken)">
+            <summary>Update my delivery address</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.OrdersController.GetAll(System.Threading.CancellationToken)">
+            <summary>List all orders (Admin) or my orders (Customer)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.OrdersController.GetById(System.Guid,System.Threading.CancellationToken)">
+            <summary>Get order by ID</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.OrdersController.Create(LojaBolo.Application.DTOs.CreateOrderRequest,System.Threading.CancellationToken)">
+            <summary>Create a new order</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.OrdersController.UpdateStatus(System.Guid,LojaBolo.Application.DTOs.UpdateOrderStatusRequest,System.Threading.CancellationToken)">
+            <summary>Update order status (Admin only)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.OrdersController.Cancel(System.Guid,System.String,System.Threading.CancellationToken)">
+            <summary>Cancel an order</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.GetAll(System.Boolean,System.Threading.CancellationToken)">
+            <summary>List all active products</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.GetByCategory(System.Guid,System.Threading.CancellationToken)">
+            <summary>Get products by category</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.Search(System.String,System.Threading.CancellationToken)">
+            <summary>Search products by name or description</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.GetById(System.Guid,System.Threading.CancellationToken)">
+            <summary>Get product by ID</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.Create(LojaBolo.Application.DTOs.ProductRequest,System.Threading.CancellationToken)">
+            <summary>Create a new product (Admin only)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.Update(System.Guid,LojaBolo.Application.DTOs.ProductRequest,System.Threading.CancellationToken)">
+            <summary>Update a product (Admin only)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.AddStock(System.Guid,LojaBolo.API.Controllers.AddStockRequest,System.Threading.CancellationToken)">
+            <summary>Add stock to a product (Admin only)</summary>
+        </member>
+        <member name="M:LojaBolo.API.Controllers.ProductsController.Delete(System.Guid,System.Threading.CancellationToken)">
+            <summary>Deactivate a product (Admin only)</summary>
+        </member>
+    </members>
+</doc>

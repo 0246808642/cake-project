@@ -1,0 +1,15 @@
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\bin\Debug\net9.0\LojaBolo.Application.deps.json
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\bin\Debug\net9.0\LojaBolo.Application.dll
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\bin\Debug\net9.0\LojaBolo.Application.pdb
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\bin\Debug\net9.0\LojaBolo.Domain.dll
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\bin\Debug\net9.0\LojaBolo.Domain.pdb
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.Application.csproj.AssemblyReference.cache
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.Application.AssemblyInfoInputs.cache
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.Application.AssemblyInfo.cs
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.Application.csproj.CoreCompileInputs.cache
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.CD5A429A.Up2Date
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.Application.dll
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\refint\LojaBolo.Application.dll
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\LojaBolo.Application.pdb
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Application\obj\Debug\net9.0\ref\LojaBolo.Application.dll

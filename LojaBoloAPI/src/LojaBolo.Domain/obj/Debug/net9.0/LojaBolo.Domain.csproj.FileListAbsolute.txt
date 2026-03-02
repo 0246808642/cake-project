@@ -1,0 +1,11 @@
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\bin\Debug\net9.0\LojaBolo.Domain.deps.json
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\bin\Debug\net9.0\LojaBolo.Domain.dll
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\bin\Debug\net9.0\LojaBolo.Domain.pdb
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\LojaBolo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\LojaBolo.Domain.AssemblyInfoInputs.cache
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\LojaBolo.Domain.AssemblyInfo.cs
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\LojaBolo.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\LojaBolo.Domain.dll
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\refint\LojaBolo.Domain.dll
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\LojaBolo.Domain.pdb
+C:\Users\Caique\source\react\reactweb\loja-de-bolo\LojaBoloAPI\src\LojaBolo.Domain\obj\Debug\net9.0\ref\LojaBolo.Domain.dll

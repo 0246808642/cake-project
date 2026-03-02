@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LojaBolo.API/LojaBolo.API.csproj" />
+    <Project Path="src/LojaBolo.Application/LojaBolo.Application.csproj" />
+    <Project Path="src/LojaBolo.Domain/LojaBolo.Domain.csproj" />
+    <Project Path="src/LojaBolo.Infrastructure/LojaBolo.Infrastructure.csproj" />
+  </Folder>
+</Solution>

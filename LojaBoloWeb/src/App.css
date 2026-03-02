@@ -1,0 +1,11 @@
+/* Reset App CSS since we use index.css for global styling */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding: 40px 0;
+}

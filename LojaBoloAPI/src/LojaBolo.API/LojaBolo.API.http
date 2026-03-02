@@ -1,0 +1,6 @@
+@LojaBolo.API_HostAddress = http://localhost:5149
+
+GET {{LojaBolo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
